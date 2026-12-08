@@ -10,7 +10,7 @@
     "doctor": "npx react-doctor@latest"
   },
   "dependencies": {
-    "framer-motion": "^12.42.0",
+    "framer-motion": "^15.0.1",
     "lenis": "^1.3.25",
     "lucide-react": "^1.21.0",
     "next": "^16.5.0",
