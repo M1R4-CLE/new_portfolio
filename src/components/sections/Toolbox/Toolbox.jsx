@@ -44,7 +44,7 @@ export default function Toolbox() {
     { text: "Loading developer profile...", color: "text-stone-400", mt: true },
     { text: "✓ Portfolio ready.", color: "text-emerald-400" },
     { text: "✓ Ready.", color: "text-emerald-500 dark:text-emerald-400" },
-    { text: "Available Technologies", color: "text-stone-900 dark:text-white font-semibold", mt: true }
+    { text: "> Available Technologies", color: "font-mono font-semibold text-emerald-600 dark:text-emerald-400", mt: true }
   ]
 
   useEffect(() => {
